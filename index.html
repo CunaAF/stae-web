@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAE - Secretariado Técnico de Administração Eleitoral</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-vote-yea"></i>
+                <span>STAE-Maputo Cidade</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#servicos" class="nav-link" data-section="servicos">Serviços</a>
+                <a href="#sobre" class="nav-link" data-section="sobre">Sobre Nós</a>
+                <a href="#mmv" class="nav-link" data-section="mmv">MMV</a>
+                <a href="#contactos" class="nav-link" data-section="contactos">Contactos</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <!-- Hero Banner with Image Slider -->
+        <div class="hero-section">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <div class="floating-elements">
+                    <div class="float-element"></div>
+                    <div class="float-element"></div>
+                    <div class="float-element"></div>
+                </div>
+            </div>
+            
+            <!-- Image Slider -->
+            <div class="image-slider">
+                <div class="slide active">
+                    <img src="images/IMG-20230317-WA0039.jpg" alt="STAE Atividade 1">
+                </div>
+                <div class="slide">
+                    <img src="images/IMG-20230322-WA0017.jpg" alt="STAE Atividade 2">
+                </div>
+                <div class="slide">
+                    <img src="images/Mobile-ID-votacao.gif" alt="STAE Atividade 3">
+                </div>
+                <div class="slide">
+                    <img src="images/images (3).jpeg" alt="STAE Atividade 4">
+                </div>
+                <div class="slide">
+                    <img src="images/IMG-20241009-WA0100.jpg" alt="STAE Atividade 5">
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <!-- Slider Dots -->
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                    <span class="dot" data-slide="4"></span>
+                </div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Secretariado Técnico de</span>
+                        <span class="title-line gradient-text">Administração Eleitoral</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Garantindo transparência, integridade e eficiência nos processos eleitorais. 
+                        Comprometidos com a democracia e a participação cidadã.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" data-section="servicos">
+                            <span>Nossos Serviços</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="btn btn-secondary" data-section="sobre">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Saiba Mais</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section>
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h3>Registo de Eleitores</h3>
+                        <p>Cadastramento e actualização de dados dos eleitores com sistemas seguros e modernos.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3>Gestão de Candidaturas</h3>
+                        <p>Processamento e validação de candidaturas para todos os níveis de eleições.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-vote-yea"></i>
+                        </div>
+                        <h3>Organização de Eleições</h3>
+                        <p>Coordenação completa dos processos eleitorais desde o planeamento até à execução.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Apuramento de Resultados</h3>
+                        <p>Processamento rápido e transparente dos resultados eleitorais.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Formação Cívica</h3>
+                        <p>Programas de educação cívica e sensibilização para a participação democrática.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h3>Apoio Jurídico</h3>
+                        <p>Assessoria jurídica em questões eleitorais e resolução de disputas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <div class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-number" data-target="500000">0</div>
+                        <div class="stat-label">Eleitores Registados</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-vote-yea"></i>
+                        </div>
+                        <div class="stat-number" data-target="1200">0</div>
+                        <div class="stat-label">Mesas de Voto</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="stat-number" data-target="99.9">0</div>
+                        <div class="stat-label">% de Segurança</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-number" data-target="24">0</div>
+                        <div class="stat-label">Horas de Disponibilidade</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <p class="section-subtitle">Oferecemos uma gama completa de serviços para garantir processos eleitorais transparentes e eficientes</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Registo de Eleitores</h3>
+                    <p>Cadastramento e actualização de dados dos eleitores com sistemas seguros e modernos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Gestão de Candidaturas</h3>
+                    <p>Processamento e validação de candidaturas para todos os níveis de eleições.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-vote-yea"></i>
+                    </div>
+                    <h3>Organização de Eleições</h3>
+                    <p>Coordenação completa dos processos eleitorais desde o planeamento até à execução.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Apuramento de Resultados</h3>
+                    <p>Processamento rápido e transparente dos resultados eleitorais.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Formação Cívica</h3>
+                    <p>Programas de educação cívica e sensibilização para a participação democrática.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Apoio Jurídico</h3>
+                    <p>Assessoria jurídica em questões eleitorais e resolução de disputas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós Section -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre o STAE</h2>
+                    <p class="section-subtitle">O Secretariado Técnico de Administração Eleitoral é o órgão responsável pela organização e condução dos processos eleitorais, garantindo a integridade e transparência democrática.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Transparência</h4>
+                                <p>Todos os processos são conduzidos com total transparência e abertura ao escrutínio público.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Integridade</h4>
+                                <p>Mantemos os mais altos padrões de integridade em todas as nossas actividades.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Inclusão</h4>
+                                <p>Promovemos a participação de todos os cidadãos no processo democrático.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="  images/images (5).jpeg" alt="STAE Building" class="main-about-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MMV Section -->
+    <section id="mmv" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Membros de Mesa de Votos (MMV)</h2>
+                <p class="section-subtitle">Informações essenciais para os membros das mesas de voto</p>
+            </div>
+            
+            <div class="mmv-content">
+                <div class="mmv-info">
+                    <h3>Responsabilidades dos MMV</h3>
+                    <ul class="mmv-list">
+                        <li><i class="fas fa-check"></i> Garantir a ordem e segurança durante a votação</li>
+                        <li><i class="fas fa-check"></i> Verificar a identidade dos eleitores</li>
+                        <li><i class="fas fa-check"></i> Supervisionar o processo de votação</li>
+                        <li><i class="fas fa-check"></i> Participar no apuramento dos votos</li>
+                        <li><i class="fas fa-check"></i> Elaborar as actas da mesa de voto</li>
+                        <li><i class="fas fa-check"></i> Assegurar a transparência do processo</li>
+                    </ul>
+                </div>
+                
+                <div class="mmv-requirements">
+                    <h3>Requisitos para ser MMV</h3>
+                    <div class="requirement-cards">
+                        <div class="requirement-card">
+                            <i class="fas fa-id-card"></i>
+                            <h4>Cidadania</h4>
+                            <p>Ser cidadão nacional com mais de 18 anos</p>
+                        </div>
+                        <div class="requirement-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h4>Educação</h4>
+                            <p>Saber ler e escrever</p>
+                        </div>
+                        <div class="requirement-card">
+                            <i class="fas fa-balance-scale"></i>
+                            <h4>Imparcialidade</h4>
+                            <p>Não ser candidato nas eleições</p>
+                        </div>
+                        <div class="requirement-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Disponibilidade</h4>
+                            <p>Estar disponível no dia da eleição</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mmv-training">
+                    <h3>Formação para MMV</h3>
+                    <p>Oferecemos formação completa para todos os membros das mesas de voto, incluindo:</p>
+                    <div class="training-topics">
+                        <span class="topic">Procedimentos de Votação</span>
+                        <span class="topic">Legislação Eleitoral</span>
+                        <span class="topic">Gestão de Conflitos</span>
+                        <span class="topic">Apuramento de Votos</span>
+                        <span class="topic">Elaboração de Actas</span>
+                    </div>
+                </div>
+                <br>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contactos Section -->
+    <section id="contactos" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contactos</h2>
+                <p class="section-subtitle">Entre em contacto connosco para mais informações</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Endereço</h4>
+                            <p>Avenida da Karl Max no.1440 R/C<br>Cidade de Maputo</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefone</h4>
+                            <p>+258 84 740 0779<br>+258 82 727 7741</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@stae.mz<br>contacto@stae.mz</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horário</h4>
+                            <p>Segunda - Sexta: 07:30 - 15:30</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-section">
+                    <h3>Envie-nos uma Mensagem</h3>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Assunto" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Sua Mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Enviar Mensagem</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Location Map -->
+            <div class="location-section">
+                <h3>Nossa Localização</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/place/Direc%C3%A7%C3%A3o+do+STAE+da+Cidade+de+Maputo/@-25.9630194,32.5735921,17z/data=!4m14!1m7!3m6!1s0x1ee69afe05bf83d9:0x110ec1028c52b29a!2sDirec%C3%A7%C3%A3o+do+STAE+da+Cidade+de+Maputo!8m2!3d-25.9630242!4d32.576167!16s%2Fg%2F11c54_bsgg!3m5!1s0x1ee69afe05bf83d9:0x110ec1028c52b29a!8m2!3d-25.9630242!4d32.576167!16s%2Fg%2F11c54_bsgg?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <i class="fas fa-vote-yea"></i>
+                        <span>STAE</span>
+                    </div>
+                    <p>Secretariado Técnico de Administração Eleitoral - Por eleições livres, justas e transparência.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Serviços</h4>
+                        <a href="#servicos">Registo de Eleitores</a>
+                        <a href="#servicos">Gestão de Candidaturas</a>
+                        <a href="#servicos">Organização de Eleições</a>
+                        <a href="#servicos">Formação Cívica</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Informações</h4>
+                        <a href="#sobre">Sobre Nós</a>
+                        <a href="#mmv">MMV</a>
+                        <a href="#contactos">Contactos</a>
+                        <a href="#">Legislação</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Suporte</h4>
+                        <a href="#contactos">Central de Ajuda</a>
+                        <a href="#contactos">Contacto</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Documentos</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 STAE Maputo Cidade - Secretariado Técnico de Administração Eleitoral. Todos os direitos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacidade</a>
+                    <a href="#">Termos</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
